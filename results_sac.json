@@ -1,0 +1,113 @@
+{
+    "model_path": "logs\\SAC_sac_20260603_132505\\model_final.zip",
+    "config": "sac",
+    "n_episodes": 10,
+    "collision_rate": 0.0,
+    "mean_routes": 2.005,
+    "mean_distance_m": 211.1,
+    "mean_speed_kmh": 21.94,
+    "mean_center_dev_m": 0.171,
+    "mean_total_reward": 490.031,
+    "episodes": [
+        {
+            "episode": 1,
+            "routes_completed": 2.994,
+            "total_distance_m": 157.3,
+            "avg_speed_kmh": 21.46,
+            "avg_center_dev_m": 0.228,
+            "total_reward": 366.493,
+            "collision": 0,
+            "episode_length": 397
+        },
+        {
+            "episode": 2,
+            "routes_completed": 1.0,
+            "total_distance_m": 266.2,
+            "avg_speed_kmh": 21.89,
+            "avg_center_dev_m": 0.208,
+            "total_reward": 612.956,
+            "collision": 0,
+            "episode_length": 658
+        },
+        {
+            "episode": 3,
+            "routes_completed": 1.0,
+            "total_distance_m": 312.4,
+            "avg_speed_kmh": 22.16,
+            "avg_center_dev_m": 0.164,
+            "total_reward": 723.811,
+            "collision": 0,
+            "episode_length": 763
+        },
+        {
+            "episode": 4,
+            "routes_completed": 2.995,
+            "total_distance_m": 181.0,
+            "avg_speed_kmh": 22.55,
+            "avg_center_dev_m": 0.077,
+            "total_reward": 420.472,
+            "collision": 0,
+            "episode_length": 434
+        },
+        {
+            "episode": 5,
+            "routes_completed": 2.996,
+            "total_distance_m": 277.9,
+            "avg_speed_kmh": 21.8,
+            "avg_center_dev_m": 0.194,
+            "total_reward": 643.78,
+            "collision": 0,
+            "episode_length": 690
+        },
+        {
+            "episode": 6,
+            "routes_completed": 1.0,
+            "total_distance_m": 123.1,
+            "avg_speed_kmh": 21.79,
+            "avg_center_dev_m": 0.128,
+            "total_reward": 291.491,
+            "collision": 0,
+            "episode_length": 306
+        },
+        {
+            "episode": 7,
+            "routes_completed": 2.994,
+            "total_distance_m": 168.6,
+            "avg_speed_kmh": 21.63,
+            "avg_center_dev_m": 0.158,
+            "total_reward": 398.229,
+            "collision": 0,
+            "episode_length": 422
+        },
+        {
+            "episode": 8,
+            "routes_completed": 1.005,
+            "total_distance_m": 193.9,
+            "avg_speed_kmh": 21.87,
+            "avg_center_dev_m": 0.223,
+            "total_reward": 445.661,
+            "collision": 0,
+            "episode_length": 480
+        },
+        {
+            "episode": 9,
+            "routes_completed": 2.996,
+            "total_distance_m": 253.3,
+            "avg_speed_kmh": 22.45,
+            "avg_center_dev_m": 0.125,
+            "total_reward": 589.493,
+            "collision": 0,
+            "episode_length": 610
+        },
+        {
+            "episode": 10,
+            "routes_completed": 1.075,
+            "total_distance_m": 177.1,
+            "avg_speed_kmh": 21.83,
+            "avg_center_dev_m": 0.201,
+            "total_reward": 407.922,
+            "collision": 0,
+            "episode_length": 439
+        }
+    ]
+}

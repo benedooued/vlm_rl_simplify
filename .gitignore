@@ -1,0 +1,67 @@
+# =====================
+# ENV VIRTUEL
+# =====================
+venv/
+env/
+.venv/
+ENV/
+
+# =====================
+# PYTHON
+# =====================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# =====================
+# JUPYTER
+# =====================
+.ipynb_checkpoints/
+
+# =====================
+# VARIABLES SECRETS
+# =====================
+.env
+config.yaml
+*.key
+*.pem
+
+# =====================
+# MODELS / ML ARTIFACTS
+# =====================
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+*.pkl
+
+checkpoints/
+models/
+runs/
+logs/
+wandb/
+mlruns/
+
+# =====================
+# RL / SIMULATION (CARLA, etc.)
+# =====================
+results/
+results-video/
+results-db/
+output/
+data/
+
+# =====================
+# SYSTEM FILES
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# IDE
+# =====================
+.vscode/
+.idea/
